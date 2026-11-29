@@ -1,5 +1,7 @@
 # Pierre Deligne: papers
 
+**Read online:** Hodge I ([French](https://kokunoyumeto.github.io/ega-fga-sga/fr/deligne-hodge-1/), [English](https://kokunoyumeto.github.io/ega-fga-sga/en/deligne-hodge-1/)); Hodge II ([French](https://kokunoyumeto.github.io/ega-fga-sga/fr/deligne-hodge-2/), [English](https://kokunoyumeto.github.io/ega-fga-sga/en/deligne-hodge-2/)); Hodge III ([French](https://kokunoyumeto.github.io/ega-fga-sga/fr/deligne-hodge-3/), [English](https://kokunoyumeto.github.io/ega-fga-sga/en/deligne-hodge-3/)); Weil I ([French](https://kokunoyumeto.github.io/ega-fga-sga/fr/deligne-weil-1/), [English](https://kokunoyumeto.github.io/ega-fga-sga/en/deligne-weil-1/)); Weil II ([French](https://kokunoyumeto.github.io/ega-fga-sga/fr/deligne-weil-2/), [English](https://kokunoyumeto.github.io/ega-fga-sga/en/deligne-weil-2/)). On the website each statement and numbered paragraph has its own address, the references are links and the text can be searched; the site is built from this repository.
+
 LaTeX editions of papers by Pierre Deligne: the French text as printed, and English translations. So far: *Théorie
 de Hodge* I–III and *La conjecture de Weil* I–II.
 [Version française](README.fr.md)
